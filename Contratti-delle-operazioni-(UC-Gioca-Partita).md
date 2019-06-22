@@ -15,6 +15,6 @@ Sintesi dei contratti delle operazioni
 ## CO3: giocaPartita
 **OPERAZIONE**: giocaPArtita()\
 **RIFERIMENTI**: User story Gioca partita\
-**PRE_CONDIZIONI**: Giocatore autenticato e connesso ad una partita in svolgimento\
-**POST_CONDIZIONI**: Viene inviato un messaggio di comando m al sistema
+**PRE_CONDIZIONI**: Giocatore autenticato \
+**POST_CONDIZIONI**: Viene cercata una Partita p in stato CERCA_GIOCATORI. Se non esiste viene creata un istanza di Partita p e viene messa in stato CERCA_GIOCATORI. Viene comunicato al Giocatore l'ID della Partita p
   
