@@ -1,6 +1,6 @@
 # Contratti delle operazioni
 Sintesi dei contratti delle operazioni
-## CO1: preparaPartita
+## CO5: preparaPartita
 **OPERAZIONE**: preparaPartita(idGiocatore)\
 **RIFERIMENTI**: User story Preparare una partita, SD Preparare Partita Modalità Classica\
 **PRE_CONDIZIONI**: Giocatore autenticato dal sistema\
@@ -10,7 +10,7 @@ Sintesi dei contratti delle operazioni
 * gli attributi di p sono stati inizializzati
   
   
-## CO2: selezionaModalitaGioco
+## CO6: selezionaModalitaGioco
 **OPERAZIONE**: selezionaModalitaGioco(idModalita)\
 **RIFERIMENTI**: User story Preparare una partita, SD Preparare Partita Modalità Classica\
 **PRE_CONDIZIONI**: è in corso la preparazione di una partita p\
@@ -20,7 +20,7 @@ Sintesi dei contratti delle operazioni
 * m è stata associata ad una DescrizioneModalita, in base alla corrispondenza con idModalita
 * gli attributi di m sono stati inizializzati
 
-## CO3: selezionaLivello
+## CO7: selezionaLivello
 **OPERAZIONE**: selezionaLivello(idLivello)\
 **RIFERIMENTI**: User story Preparare una partita, SD Preparare Partita Modalità Classica\
 **PRE_CONDIZIONI**: è stata creata una istanza m di Modalita\
