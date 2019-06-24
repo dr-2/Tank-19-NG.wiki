@@ -12,11 +12,11 @@ Sintesi dei contratti delle operazioni
 **PRE_CONDIZIONI**: Giocatore autenticato e connesso ad una partita. Partita in svolgimento\
 **POST_CONDIZIONI**: Il giocatore riceve l'aggiornamento di stato e lo visualizza appena possibile
 
-## CO3: trovaPartita
-**OPERAZIONE**: trovaPrtita()\
+## CO3: creaPartita
+**OPERAZIONE**: creaPrtita()\
 **RIFERIMENTI**: User story Gioca partita\
 **PRE_CONDIZIONI**: Giocatore autenticato \
-**POST_CONDIZIONI**: Viene cercata una Partita p in stato CERCA_GIOCATORI. Se non esiste viene creata un istanza di Partita p e viene messa in stato CERCA_GIOCATORI. Viene comunicato al Giocatore l'ID della Partita p
+**POST_CONDIZIONI**: Viene creata un istanza di Partita p e viene messa in stato CERCA_GIOCATORI. Viene comunicato al Giocatore l'ID della Partita p. Viene creata una istanza t di OggettoDiGioco tank e viene assegnata al giocatore g
   
 ## CO4: connettiPartita
 **OPERAZIONE**: connettiPartita(idPartita)\
