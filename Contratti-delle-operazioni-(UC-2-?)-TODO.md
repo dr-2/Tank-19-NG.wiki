@@ -1,5 +1,12 @@
 # Contratti delle operazioni
 Sintesi dei contratti delle operazioni
+
+## CO3: creaPartita
+**OPERAZIONE**: creaPrtita(idGiocatore)\
+**RIFERIMENTI**: User story Gioca partita\
+**PRE_CONDIZIONI**: Giocatore autenticato \
+**POST_CONDIZIONI**: Viene creata un istanza di Partita p e viene messa in stato CERCA_GIOCATORI. Viene comunicato al Giocatore l'ID della Partita p. Viene creata una istanza t di OggettoDiGioco tank e viene assegnata al giocatore g
+
 ## CO5: preparaPartita
 **OPERAZIONE**: preparaPartita(idGiocatore)\
 **RIFERIMENTI**: User story Preparare una partita, SD Preparare Partita Modalità Classica\
