@@ -6,4 +6,5 @@
 **POST_CONDIZIONI**: 
 * una istanza c di Comando viene assegnata a t.
 * viene invocato t.eseguiComando()
+* viene applicata una delle regole di collisione
 * lo stato del sistema viene aggiornato
