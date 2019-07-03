@@ -1,34 +1,26 @@
 **CO8: verificaCollisioneMovimento**\
-**OPERAZIONE**: verificaCollisioneMovimento(giocatoreID, newPos).\
+**OPERAZIONE**: isColliding(OggettoDiGioco oggettoCheSiMuove).\
 **RIFERIMENTI**: User story Gioca Partita.\
 **PRE_CONDIZIONI**: 
-* il Giocatore (autenticato) ha iniziato una partita
-* il Giocatore ha inviato il comando muoviCarroAtmato(giocaotoreID, newPosizione) per spostare il Tank nella posizione newPosizione
-* è stata creata un'istanza newPos di Posizione
-
+* Un istanza p di Partita è in corso
+* Un OggettoDiGioco o deve muoversi in una delle direzioni
 
 **POST_CONDIZIONI**: 
-* è stata creata un'istanza valPos di ValidatorePosizione
-* valPos è stato associato con lo stato s della Partita corrente p
-* valPos è stato associato con il Tank t mosso dal giocatore
-* valPos è stato associato con newPos
-* il Tank del giocatore viene spostato in newPos oppure è stata creata un'istanza di Collisione
 
-
-**CO9: verificaCollisioneSparo**\
-**OPERAZIONE**: verificaCollisioneSparo(giocatoreID).\
+**CO9: applicaCollisione**\
+**OPERAZIONE**: applicaCollisione().\
 **RIFERIMENTI**: User story Gioca Partita.\
 **PRE_CONDIZIONI**:
-* il Giocatore (autenticato) ha iniziato una partita
-* il Giocatore ha inviato il comando spara(giocatoreID) per sparare con il suo Tank verso la direzione d
-* è stata creata un'istanza di Colpo c
-* il colpo c è stato associato con la direzione d
-
-
+* isColliding è stato invocato ed ha restituito true
 **POST_CONDIZIONI**: 
-* è stata creata un'istanza valPos di ValidatorePosizione
-* valPos è stato associato con lo stato s della Partita corrente p
-* valPos è stato associato con il colpo c del Tank t del giocatore
-* valPos è stato associato con d
-* il colpo del Tank del giocatore viene spostato verso d
-* è stata creata un'istanza di Collisione
+* è stata creata un istanza r di RegolaCollisione
+* viene applicata la regola r, invocando il metodo r.applicaEffetto(oggettoMosso, oggettoCheSubisceCollisione)
+
+**CO10: fuoco**\
+**OPERAZIONE**: eseguiComando().\
+**RIFERIMENTI**: User story Gioca Partita.\
+**PRE_CONDIZIONI**:
+* un Giocatore g in possesso di un Tank t richiede il comando fuoco.
+**POST_CONDIZIONI**: 
+* una istanza c di Comando viene assegnata a t.
+* viene invocato t.eseguiComando()
